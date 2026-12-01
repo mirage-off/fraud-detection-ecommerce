@@ -1,1 +1,45 @@
+# direnv
 .direnv/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Environnements Python
+.venv/
+venv/
+pycache/
+*.py[cod]
+
+# Logs
+*.log
+logs/
+
+# Données et volumes locaux
+data/
+volumes/
+*.sqlite
+*.sqlite3
+*.db
+
+# Fichiers temporaires
+.tmp/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Fichiers générés
+
+dist/
+build/
+*.egg-info/
+
+# IDE et éditeurs
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db

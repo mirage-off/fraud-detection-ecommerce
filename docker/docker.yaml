@@ -110,6 +110,10 @@ services:
       AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
       AIRFLOW_ADMIN_USERNAME: ${AIRFLOW_ADMIN_USERNAME:-admin}
       AIRFLOW_ADMIN_PASSWORD: ${AIRFLOW_ADMIN_PASSWORD:-admin}
+      SOURCE_DB_HOST: ${SOURCE_DB_HOST:-postgres_source}
+      SOURCE_DB_PORT: ${SOURCE_DB_PORT:-5432}
+      DWH_DB_HOST: ${DWH_DB_HOST:-postgres_dwh}
+      DWH_DB_PORT: ${DWH_DB_PORT:-5432}      
     volumes:
       - ../dags:/opt/airflow/dags
       - ../scripts:/opt/airflow/scripts
@@ -148,6 +152,10 @@ services:
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@airflow-meta:5432/airflow
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
       AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+      SOURCE_DB_HOST: ${SOURCE_DB_HOST:-postgres_source}
+      SOURCE_DB_PORT: ${SOURCE_DB_PORT:-5432}
+      DWH_DB_HOST: ${DWH_DB_HOST:-postgres_dwh}
+      DWH_DB_PORT: ${DWH_DB_PORT:-5432}
     ports:
       - "127.0.0.1:8080:8080"
     volumes:
@@ -178,6 +186,10 @@ services:
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@airflow-meta:5432/airflow
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
       AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "true"
+      SOURCE_DB_HOST: ${SOURCE_DB_HOST:-postgres_source}
+      SOURCE_DB_PORT: ${SOURCE_DB_PORT:-5432}
+      DWH_DB_HOST: ${DWH_DB_HOST:-postgres_dwh}
+      DWH_DB_PORT: ${DWH_DB_PORT:-5432}
     volumes:
       - ../dags:/opt/airflow/dags
       - ../scripts:/opt/airflow/scripts

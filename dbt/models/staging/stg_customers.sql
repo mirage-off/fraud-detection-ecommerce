@@ -19,6 +19,6 @@ SELECT
     customer_unique_id,
     customer_zip_code_prefix,
     LOWER(TRIM(COALESCE(customer_city, 'unknown'))) AS customer_city,
-    UPPER(TRIM(customer_state, NULL)) AS customer_state
+    UPPER(TRIM(customer_state)) AS customer_state
 FROM source_customers
 WHERE row_num = 1

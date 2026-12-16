@@ -35,3 +35,10 @@ models:
     staging:
       +schema: staging
       +materialized: view
+    marts:
+      core:
+        +schema: analytics
+        +materialized: table
+      security:
+        +schema: security
+        +materialized: table
